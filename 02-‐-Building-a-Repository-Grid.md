@@ -12,9 +12,7 @@ Within the layout file `view/adminhtml/layout/example.xml`, add the following:
                 name="loki_admin_example.grid"
                 template="Yireo_LokiAdminComponents::grid.phtml">
                 <arguments>
-                    <argument name="namespace" xsi:type="string">product_listing</argument>
                     <argument name="provider" xsi:type="string">Magento\Catalog\Api\ProductRepositoryInterface</argument>
-                    <argument name="provider_handler" xsi:type="string">repository</argument>
                 </arguments>
             </block>
         </referenceContainer>
