@@ -96,3 +96,20 @@ class GridViewModel extends OriginalGridViewModel
     }
 }
 ```
+
+# Overriding cell templates
+Each cell (so a column in a row) could be styled via a cell template (PHTML). By default, cell templates are either determined via the XML layout or a DI-type configuration of `Yireo\LokiAdminComponents\Grid\Cell\CellTemplateResolver`. However, you could also override the `getCellTemplates()` method to supply the right cell templates.
+
+```php
+class GridViewModel extends OriginalGridViewModel
+{
+    #[Override]
+    public function getCellTemplates(): array
+    {
+        return [
+            ...parent::getCellTemplates(),
+            'foobar' => 'Yireo_Example::grid/cell/foobar.phtml'
+        ];
+    }
+}
+```
