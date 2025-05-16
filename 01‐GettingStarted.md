@@ -1,1 +1,0 @@
-To get started, we recommend you to build a simple module with admin features and then add a grid to it.
