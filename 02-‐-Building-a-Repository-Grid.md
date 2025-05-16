@@ -1,19 +1,3 @@
-# Create an admin module
-First of all, build your own Magento module with the following base elements:
-
-- `etc/module.xml` module defition file;
-- `registration.php` module registration file;
-- `etc/adminhtml/routes.xml` to define your own route in the admin;
-- Backend controller class that renders a page via the XML layout;
-- `etc/acl.xml` file for proper permissions;
-- Optionally `etc/adminhtml/menu.xml` file to bring users to your backend page;
-- Optionally `composer.json` for installing this module via composer;
-
-And last but not least, an XML layout file that allows adding content to your specific page. This is where we kick
-off the Loki story. Below, we assume this file to be called `view/adminhtml/layout/example.xml`.
-
-We assume that you are a Magento developer and that you are able to get this far.
-
 # Adding XML layout
 Within the layout file `view/adminhtml/layout/example.xml`, add the following:
 
