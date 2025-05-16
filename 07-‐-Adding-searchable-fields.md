@@ -3,7 +3,7 @@ Search functionality is only enabled, if the LokiAdminComponents logic is able t
 # Searchable fields in the XML layout
 You can hard-code the fields (columns) that should be searched through via the block argument `searchable_fields`.
 
-@todo: Add code sample
+See the page on modifying things via the XML layout.
 
 # Searchable fields with arrays
 When the provider handler `array` is used, the provider (the class that implements `Yireo\LokiAdminComponents\Provider\ArrayProviderInterface`) needs to implement a method `getColumns()` and this method is used to supply the searchable fields. In other words, by default, all fields are searched through.
