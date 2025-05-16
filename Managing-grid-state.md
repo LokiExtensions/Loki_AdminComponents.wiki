@@ -6,3 +6,18 @@ Do **not** inject the class `Yireo\LokiAdminComponents\Grid\State` directly, bec
 If you want to use additional parameters, just call upon the `Yireo\LokiAdminComponents\Grid\State` methods `get()` and `save()` to retrieve and/or store your parameter.
 
 # Namespacing your grid
+By default, the block its layout name (which is unique) is used to set the namespace of a grid block. For example, in the case below, the namespace is set to `loki_admin_products.grid`.
+
+```xml
+<block name="loki_admin_products.grid" ...>...</block>
+```
+
+However, you can also override this with the block argument `namespace`. This can be handy, because in the LokiAdminComponents the namespace is also used to retrieved stored UI bookmark configurations (as managed by the Magento core). In the example below, the namespace is set to `product_listing`, which makes sure that values like column ordering are shared between this LokiAdminComponents grid and the regular Magento products grid:
+
+```xml
+<block name="loki_admin_products.grid" ...>
+    <arguments>
+        <argument name="namespace" xsi:type="string">product_listing</argument>
+    </arguments>
+</block>
+```
