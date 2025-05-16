@@ -12,7 +12,7 @@ Example configuration of cell templates:
 <block name="loki_admin_example_array_grid.grid">
     <arguments>
         <argument name="provider" xsi:type="string">Yireo\Example\Provider\ExampleProvider</argument>
-        <argument name="cell_actions" xsi:type="array">
+        <argument name="cell_templates" xsi:type="array">
             <item name="foobar" xsi:type="string">Yireo_Example::grid/cell/foobar.phtml</item>
         </argument>
     </arguments>
