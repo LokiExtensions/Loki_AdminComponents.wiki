@@ -1,5 +1,3 @@
-# Building your first Loki admin module
-
 ### Create an admin module
 First of all, build your own Magento module with the following base elements:
 
