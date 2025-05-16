@@ -1,4 +1,4 @@
-### Create an admin module
+# Create an admin module
 First of all, build your own Magento module with the following base elements:
 
 - `etc/module.xml` module defition file;
@@ -14,7 +14,7 @@ off the Loki story. Below, we assume this file to be called `view/adminhtml/layo
 
 We assume that you are a Magento developer and that you are able to get this far.
 
-### Adding XML layout
+# Adding XML layout
 Within the layout file `view/adminhtml/layout/example.xml`, add the following:
 
 ```xml
@@ -46,7 +46,7 @@ As you can see, you simply define your own grid block, while reusing the PHTML t
 a class. In this example, it is inserted as a string, because the product repository class does not implement the required
 `ArgumentInterface`. A provider could be either `repository`, `collection` or `array`.
 
-### Transforming the grid block into a Loki Component
+# Transforming the grid block into a Loki Component
 Next, we will need to transform the grid block into a Loki Component, allowing for magic to happen on the JavaScript-level (using
 Alpine.js) and the PHP-level. For this, we create a file `etc/loki_components.xml` with the following content:
 
@@ -66,5 +66,5 @@ not good enough. For this, it is normal to create your own ViewModel class, exte
 
 In most cases, you do not need to extend the repository class. If you want to do this, **let us know** first via an GitHub Issue.
 
-### Done
+# Done
 If you refresh the cache, you should now have a workable grid.
